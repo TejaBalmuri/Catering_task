@@ -1,0 +1,126 @@
+*{
+    margin: 0px;
+    padding: 0px;
+}
+.navbar{
+    height:80px;
+    background-color: #FFFFFF;
+    display:flex;
+    line-height: 80px;
+    justify-content:space-between ;   
+}
+.logo{
+    padding-left:30px;
+    font-size:25px;
+    
+}
+.navright{
+    display:flex;
+    gap: 40px;
+    padding-right:60px;
+    font-size: 23px;
+}
+summary a{
+    text-decoration: none;
+}
+details summary{
+    list-style-type: none;
+}
+#foodimage{
+    height:800px;
+    width:100vw;
+}
+.main-header{
+    display:flex;
+    flex-direction: column;
+    align-items: center;
+    gap:50px;
+}
+.about{
+    height:800px;
+    width:1500px;
+    display:flex;
+    gap:50px;
+}
+.about-para{
+    text-align: center;
+}
+#about-head{
+    font-size: 60px;
+    padding:60px 0px 0px 0px;
+    font-family: 'Courier New', Courier, monospace;
+}
+#about-sub{
+    font-size:20px;
+    font-family:cursive;
+    padding-bottom:60px;
+}
+.about-para p{
+    font-size: 30px;
+    text-align: left;
+    padding-bottom:60px ;
+}
+.Our-menu{
+    display:flex;
+    height:750px;
+    width:1500px;
+    justify-content: space-between;
+}
+.menu-content{
+    display:flex;
+    flex-direction: column;
+    justify-content: space-around;
+    padding-left: 50px;
+}
+.menu-content h1{
+    font-size: 50px;
+    font-weight: normal;
+    text-align: center;
+}
+.menu-content h4{
+    font-size: 35px;
+    margin-bottom:20px;
+    font-weight: normal;
+    font-family:'Courier New', Courier, monospace;
+}
+.menu-content p{
+    font-size: 20px;
+}
+.contact{
+    display: flex;
+    flex-direction: column;
+    gap:50px;
+    height:750px;
+    width:1500px;
+}
+.contact h1{
+    font-size: 50px;
+    font-weight: normal;
+}
+.contact h2{
+    color:rgb(65, 65, 159);
+}
+.contact p{
+    font-size: 20px;
+}
+form{
+    display: flex;
+    flex-direction: column;
+    gap:30px;
+    width:100%;
+}
+form input{
+    padding: 15px;
+}
+.contact button{
+    height:30px;
+    width:150px;
+}
+footer{
+    background-color: rgb(185, 183, 183);
+    height:80px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 20px;
+}
